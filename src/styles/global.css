@@ -1,0 +1,74 @@
+:root {
+  /* ── Picky Anomaly design tokens — obsidian · violet · silver ── */
+  --ink: #08080a;
+  --ink-2: #0e0c16;
+  --ink-3: #161226;
+  --paper: #f2f0ea;
+  --paper-dim: rgba(242, 240, 234, 0.62);
+  --paper-faint: rgba(242, 240, 234, 0.34);
+  --iris: #b7a6ff;      /* primary anomaly violet */
+  --iris-deep: #7a6cc4; /* atmosphere violet */
+  --silver: #8f8ba4;    /* instrument silver */
+  --signal: #e8291c;    /* legacy signal — kept for compat */
+  --line: rgba(242, 240, 234, 0.1);
+  --line-strong: rgba(183, 166, 255, 0.22);
+
+  --font-display: 'Archivo', system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+
+  --pad-x: clamp(1.25rem, 4vw, 3.5rem);
+  --max-w: 1600px;
+
+  color-scheme: dark;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  background: var(--ink);
+  color: var(--paper);
+  font-family: var(--font-display);
+  font-size: 16px;
+  line-height: 1.4;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--signal);
+  color: var(--ink);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
